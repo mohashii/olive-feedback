@@ -97,11 +97,33 @@ body:
         - Other / not sure
     validations:
       required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic info (Mac and iPhone app)
+      description: >
+        If your Olive has Help → Copy Diagnostic Info (Mac) or … → About Olive → Copy diagnostic info,
+        paste the result here. It lists the app version and your system, and never includes your notes
+        or file names.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: >
+        Open it with Help → Show Logs in Finder (Mac) or … → About Olive → Show logs (iPhone), and attach
+        the file or paste the lines around the problem. **The log contains the names of your files and
+        folders (not their contents), and this repository is public.** Read it before attaching, and
+        remove any names you do not want to share.
+    validations:
+      required: false
   - type: checkboxes
     id: checks
     attributes:
       label: Before submitting
       options:
         - label: I checked [Troubleshooting](https://olive-markdown.pages.dev/guide/troubleshooting)
-        - label: This snippet contains nothing confidential
+        - label: This snippet (and the log, if attached) contains nothing confidential
           required: true
