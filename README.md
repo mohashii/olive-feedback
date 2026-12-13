@@ -13,10 +13,12 @@ Olive lets you write Markdown without seeing the syntax. Formatting stays visibl
 | Platform | Status |
 | --- | --- |
 | **Mac** | [Download from Releases](https://github.com/mohashii/olive-feedback/releases/latest) — macOS 13.3 or later, Apple Silicon and Intel |
+| **iPhone** | [Download on the App Store](https://apps.apple.com/app/id6812425980) — iOS 17 or later |
+| **Windows** | [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9N87P7WPZFSM) — Windows 10 version 1809 or later |
 | **VS Code extension** | [Olive — Visual Markdown Editor on the Marketplace](https://marketplace.visualstudio.com/items?itemName=mohashi.olive-markdown) |
-| iPad and iPhone apps | In development, not released |
+| iPad | In development, not released |
 
-How to use Olive — on the Mac and in VS Code — is in the **[user guide](https://olive-markdown.pages.dev/guide/)**: blocks, keyboard shortcuts, folders and saving on the Mac, opening a file in Olive in VS Code, exporting to HTML and PDF.
+How to use Olive — on the Mac, on the iPhone and in VS Code — is in the **[user guide](https://olive-markdown.pages.dev/guide/)**: blocks, keyboard shortcuts, folders and saving on the Mac, opening a file in Olive in VS Code, exporting to HTML and PDF.
 
 ## Reporting something
 
@@ -43,7 +45,7 @@ Olive collects no telemetry and has no analytics of any kind — this issue trac
 
 ## Changelog
 
-The Mac app's release notes are on [Releases](https://github.com/mohashii/olive-feedback/releases). The VS Code extension's version history is on its
+The Mac app's release notes are on [Releases](https://github.com/mohashii/olive-feedback/releases). The iPhone app's version history is on the [App Store](https://apps.apple.com/app/id6812425980). The VS Code extension's version history is on its
 [Marketplace Changelog tab](https://marketplace.visualstudio.com/items?itemName=mohashi.olive-markdown&ssr=false#version-history).
 
 ## Licence
